@@ -2,6 +2,6 @@
 ## Martian-Appletree's personal blog ##
 
 > ### _Non est ad astra mollis e terris via:_ there is no easy way to the stars
-\-\- _ __ -Senseca__ _
+\-\- ___Senseca___
 
 ***
